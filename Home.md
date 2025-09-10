@@ -1,0 +1,5 @@
+O que é o sistema e o que ele faz:
+O QuizApp é um aplicativo mobile desenvolvido em Kotlin, projetado para oferecer uma experiência interativa de aprendizado e entretenimento através de questionários. O sistema permite que usuários se cadastrem, façam login em suas contas, participem de diversos quizzes pré-definidos e acompanhem seu desempenho através de um histórico de resultados.
+
+Motivação para o desenvolvimento:
+A principal motivação para o desenvolvimento do QuizApp foi aplicar e aprofundar os conhecimentos adquiridos na disciplina de Processo de Desenvolvimento de Software e Programação para dispositivos moveis, com foco na metodologia ágil Scrum. Além disso, buscou-se criar uma solução funcional e engajadora que pudesse ser utilizada como ferramenta de estudo ou passatempo, consolidando habilidades em desenvolvimento mobile nativo com Kotlin, incluindo a criação de frontend e backend integrados.
